@@ -22,8 +22,8 @@ So that I can view them later
 
 ```
 As a user 
-I want to be able to remove films from my profile
-So that I can delete them 
+I want to be able to delete films from my profile
+So that they no longer show up in my lists
 ```
 
 ```
@@ -34,13 +34,13 @@ So that I can ???
 
 ```
 As a user 
-I want to be able to
+I want to be able to specify my location
 So that I can see if my favourite films are show nearby
 ```
 
 ```
 As a user 
-Because I am think
+Because I am thick
 I would like to be recommended films
 ```
 
