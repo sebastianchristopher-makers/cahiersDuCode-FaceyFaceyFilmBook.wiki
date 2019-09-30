@@ -2,8 +2,8 @@
 # The Options(Language)
 ## There were 3 main options for writing a Machine Learning Recommending Algorithm
 * Use Ruby
-* * Somewhat straightforward to implement and keeps with the JS/Ruby theme
+  * Somewhat straightforward to implement and keeps with the JS/Ruby theme
 * Use Javascript
-* * Keeps with the JS/Ruby theme and is a nice challenge - There might not be enough time to easily do this.
+  * Keeps with the JS/Ruby theme and is a nice challenge - There might not be enough time to easily do this.
 * Use Python
-* * Would require learning Python to a competent level to write the code and then explain it to others about how it works, Python seems to have the most documentation on similar things so could be easier than expected.
+  * Would require learning Python to a competent level to write the code and then explain it to others about how it works, Python seems to have the most documentation on similar things so could be easier than expected.
