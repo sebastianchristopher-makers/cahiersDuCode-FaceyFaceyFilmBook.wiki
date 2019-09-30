@@ -76,7 +76,7 @@ I would like to sign up
 
 ## User Requirements
 
-* [ ] Create a hello world app
+* [ ] Hello world app
 * [ ] Implement CI/CD
 * [ ] Configure testing environment
 * [ ] Deploy to Heroku
@@ -84,10 +84,11 @@ I would like to sign up
 * [ ] Create a user profile
 * [ ] Create a user model
 * [ ] Create a film model
-* [ ] Follow users
 * [ ] User authentication
   * [ ] Sign up
   * [ ] Login
+  * [ ] User authentication
+* [ ] Follow users
 * [ ] Review
 * [ ] Comments
 * [ ] Add to watch list
@@ -101,4 +102,3 @@ I would like to sign up
 * [ ] Ratings functionality
 * [ ] Links to where films can be watched
 * [ ] Users can see other peoples profile
-[ ] 
