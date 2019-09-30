@@ -11,5 +11,6 @@
 
 
 ### Articles and Other useful Things
-* https://medium.com/@ysmiracle/build-a-recommendation-engine-in-ruby-f6c4b44f2916 (RUBY - BASIC HOWTO ARTICLE)
-* https://github.com/javascript-machine-learning/movielens-recommender-system-javascript (JAVASCRIPT - FULL CODE(CAN BE LOOKED AT FOR EXAMPLES))
+* https://medium.com/@ysmiracle/build-a-recommendation-engine-in-ruby-f6c4b44f2916 (RUBY - Basic How to article)
+* https://github.com/javascript-machine-learning/movielens-recommender-system-javascript (JAVASCRIPT - Full code(Can be looked at for examples))
+* https://bri.im (ALL - Very useful website with links to many articles teaching the basics all the way up to advanced ML)
