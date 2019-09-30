@@ -89,12 +89,13 @@ I would like to sign up
   * [ ] Login
   * [ ] User authentication
 * [ ] Follow users
-* [ ] Review
-* [ ] Comments
+* [ ] Review functionality
+* [ ] Comments functionality
 * [ ] Add to watch list
 * [ ] Add to watched list
 * [ ] Add recommendation engine
-* [ ] Show list of films
+* [ ] Show list of watched films
+* [ ] Show list of to-watch films
 * [ ] Implement bootstrap
 * [ ] Add tags to a film
 * [ ] Comment on a film
